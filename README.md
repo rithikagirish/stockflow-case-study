@@ -33,9 +33,13 @@ stockflow-case-study/
 
 
 Language:Python 3 
+
 Framework: Flask 
+
 Database: MySQL 
+
 ORM: SQLAlchemy 
+
 Version Control: Git / GitHub 
 
 ---
